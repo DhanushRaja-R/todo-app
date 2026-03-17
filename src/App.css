@@ -1,0 +1,264 @@
+/* RESET */
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+/* BODY */
+body{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  color:#333;
+}
+.body{
+  font-family:"Segoe UI", Tahoma, sans-serif;
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  transition:0.3s;
+}
+
+/* LIGHT MODE */
+
+.body.light{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* DARK MODE */
+
+.body.dark{
+  background:#121212;
+}
+
+/* CONTAINER */
+
+.container{
+  width:700px;
+  padding:40px;
+
+  border-radius:12px;
+
+  transition:0.3s;
+
+}
+
+/* LIGHT CARD */
+
+body.light .container{
+  background:white;
+  box-shadow:0px 10px 30px rgba(0,0,0,0.2);
+}
+
+/* DARK CARD */
+
+body.dark .container{
+  background:#1e1e1e;
+  color:white;
+  box-shadow:0px 10px 30px rgba(0,0,0,0.5);
+}
+
+/* TITLE */
+
+h1{
+  color: #5e50ee;
+  text-align:center;
+  margin-bottom:20px;
+  margin-bottom: 1em;
+}
+
+/* INPUT */
+
+input{
+  width:100%;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  margin-bottom:15px;
+}
+
+/* FORM */
+
+form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+form input{
+  flex:1;
+}
+
+/* SELECT */
+
+select{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+/* ADD BUTTON */
+
+form button{
+  background:#667eea;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+form button:hover{
+  background:#5563d6;
+}
+
+/* FILTER BUTTONS */
+
+.filters{
+  margin:10px 0;
+}
+
+.filters button{
+  background:#f1f1f1;
+  border:none;
+  padding:8px 16px;
+  margin-right:6px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.filters button:hover{
+  background:#ddd;
+}
+
+/* TODO CARD */
+
+.todo{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:14px;
+  margin-top:12px;
+
+  border-radius:10px;
+
+  background:#f7f7f7;
+
+  transition:0.2s;
+}
+
+body.dark .todo{
+  background:#2a2a2a;
+}
+
+.todo:hover{
+  transform:translateY(-2px);
+  box-shadow:0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* TEXT */
+
+.todo p{
+  margin:0;
+}
+
+/* COMPLETED */
+
+.completed{
+  text-decoration:line-through;
+  opacity:0.6;
+}
+
+/* PRIORITY */
+
+.priority{
+  padding:4px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:bold;
+  color:white;
+}
+
+.low{
+  background:#28c76f;
+}
+
+.medium{
+  background:#ff9f43;
+}
+
+.high{
+  background:#ea5455;
+}
+
+/* BUTTONS */
+
+.todo button{
+  border:none;
+  padding:6px 12px;
+  margin-left:8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* COMPLETE */
+
+.complete-btn{
+  background:#28c76f;
+  color:white;
+}
+
+.complete-btn:hover{
+  background:#1fb25d;
+}
+
+/* EDIT */
+
+.edit-btn{
+  background:#7367f0;
+  color:white;
+}
+
+.edit-btn:hover{
+  background:#5e50ee;
+}
+
+/* DELETE */
+
+.delete-btn{
+  background:#ea5455;
+  color:white;
+}
+
+.delete-btn:hover{
+  background:#d63b3b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+  .container{
+    width:90%;
+  }
+
+  form{
+    flex-direction:column;
+  }
+
+}
+
+.toggle-btn{
+  float:right;
+  margin-bottom:10px;
+  border:none;
+  padding:6px 14px;
+  border-radius:6px;
+  background:#444;
+  color:white;
+  cursor:pointer;
+}
